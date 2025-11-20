@@ -1,0 +1,129 @@
+body {
+    font-family: Roboto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 100vh;
+    padding: 0 50px;
+}
+
+.header-section {
+    background-color: #1f2937;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-section-logo {
+    font-size: 24px;
+    color: #f9faf8
+}
+
+.header-section-links {
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hero-section {
+    background-color: #1f2937;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hero-section-title {
+    font-size: 48px;
+    color: #f9faf8;
+    font-weight: 900;
+}
+
+.hero-section-subtitle {
+    font-size: 18px;
+    color: #e5e7eb;
+}
+
+.hero-section-button {
+    background-color: #3882f6;
+    color: white;
+    border-radius: 8px;
+}
+
+.hero-left-side {
+    max-width: 50%;
+    display: flex;
+    flex-direction: column;
+}
+
+.information-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.information-section-title {
+    font-size: 36px;
+    color: #1f2937;
+    font-weight: 900;
+}
+
+.image-grid {
+    display: flex;
+    justify-content: space-between;    
+}
+
+.image-pack {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.quote-section {
+    background-color: #e5e7eb;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.quote {
+    font-size: 36px;
+    font-style: italic;
+    font-weight: 300;
+    color: #1f2937;
+    text-align: left;
+}
+
+.quote-author {
+    text-align: right;
+}
+
+.actionCall-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between
+}
+
+.actionCall-left-side {
+    display: flex;
+    flex-direction: column;
+}
+
+.actionCall-button {
+    flex-shrink: 0;
+    background-color: #3882f6;
+    color: white;
+    border-radius: 8px;
+    border-color: white;
+}
+
+.footer-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
